@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antrian Klinik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Ambil Antrian Klinik</h1>
+        <form id="queueForm">
+            <label for="name">Nama:</label>
+            <input type="text" id="name" required>
+            <button type="submit">Ambil Antrian</button>
+        </form>
+        <div id="queueInfo" style="display: none;">
+            <p>Nomor Antrian Anda: <span id="myNumber"></span></p>
+            <p>Posisi Anda: <span id="myPosition"></span></p>
+        </div>
+        <h2>Status Antrian</h2>
+        <p>Antrian Sedang Dipanggil: <span id="currentCalled">Tidak ada</span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
